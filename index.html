@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- FORM SECTION -->
+      <div class="form-section">
+        <h1>Student Registration Form</h1>
+
+        <form id="studentForm">
+          <div class="input-group">
+            <label>Full Name</label>
+            <input type="text" id="name" placeholder="Enter your full name" />
+            <div class="error" id="nameError"></div>
+          </div>
+
+          <div class="input-group">
+            <label>Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email" />
+            <div class="error" id="emailError"></div>
+          </div>
+
+          <div class="input-group">
+            <label>Password</label>
+            <input type="password" id="password" placeholder="Enter password" />
+            <div class="error" id="passwordError"></div>
+          </div>
+
+          <div class="input-group">
+            <label>Confirm Password</label>
+            <input
+              type="password"
+              id="confirmPassword"
+              placeholder="Confirm password"
+            />
+            <div class="error" id="confirmPasswordError"></div>
+          </div>
+
+          <div class="input-group">
+            <label>Phone Number</label>
+            <input type="text" id="phone" placeholder="Enter phone number" />
+            <div class="error" id="phoneError"></div>
+          </div>
+
+          <div class="input-group">
+            <label>Gender</label>
+            <div class="gender">
+              <label
+                ><input type="radio" name="gender" value="Male" /> Male</label
+              >
+              <label
+                ><input type="radio" name="gender" value="Female" />
+                Female</label
+              >
+            </div>
+            <div class="error" id="genderError"></div>
+          </div>
+
+          <div class="input-group">
+            <label>Course Selection</label>
+            <select id="course">
+              <option value="">Select Course</option>
+              <option value="Web Development">Web Development</option>
+              <option value="Graphic Design">Graphic Design</option>
+              <option value="Data Science">Data Science</option>
+              <option value="Mobile App Development">
+                Mobile App Development
+              </option>
+            </select>
+            <div class="error" id="courseError"></div>
+          </div>
+
+          <div class="input-group">
+            <label>Hobbies</label>
+            <div class="hobbies">
+              <label><input type="checkbox" value="Reading" /> Reading</label>
+              <label><input type="checkbox" value="Coding" /> Coding</label>
+              <label><input type="checkbox" value="Sports" /> Sports</label>
+              <label><input type="checkbox" value="Gaming" /> Gaming</label>
+            </div>
+            <div class="error" id="hobbyError"></div>
+          </div>
+
+          <div class="input-group">
+            <label>Message / About Yourself</label>
+            <textarea
+              id="message"
+              rows="4"
+              placeholder="Write something about yourself..."
+            ></textarea>
+            <div class="error" id="messageError"></div>
+          </div>
+
+          <button type="submit">Register Student</button>
+        </form>
+      </div>
+
+      <!-- DISPLAY SECTION -->
+      <div class="data-section">
+        <h2>Registered Students</h2>
+        <div id="studentList"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
